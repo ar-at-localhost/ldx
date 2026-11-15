@@ -32,8 +32,7 @@
 
     mkOutputs = pkgs: {
           default = pkgs.callPackage ./default.nix {};
-
-          vimPlugins = pkgs.callPackage ./vim-plugin.nix {};
+          vimPlugin = pkgs.callPackage ./vim-plugin.nix {};
         };
   in {
     packages = forEachSupportedSystem (
