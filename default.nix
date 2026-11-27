@@ -1,8 +1,8 @@
 {pkgs, ...}: let
   pog = import (fetchTarball {
-    name = "pog-2026-11-26";
-    url = "https://github.com/jpetrucciani/pog/archive/main.tar.gz";
-    sha256 = "sha256:13nydq0a5sjan5j9g1y8qv1gs8y16pn35nwixahnkqwxyflkmfpy";
+    name = "pog-2026-11-24";
+    url = "https://github.com/jpetrucciani/pog/archive/40a89cb.tar.gz";
+    sha256 = "sha256-DThgG+3es23ylZWmg0YXwfivHzMRQERf5b8d48rxkXU=";
   }) {
       inherit pkgs;
     };
