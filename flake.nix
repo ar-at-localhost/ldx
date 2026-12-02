@@ -50,6 +50,9 @@
       {pkgs, ...}: mkOutputs pkgs
     );
 
-    nixvimModules.ldx = ./nixvim.nix;
+    nixvimModules = {
+      default = ./nixvim.nix;
+      ldx = ./nixvim.nix;
+    };
   };
 }
